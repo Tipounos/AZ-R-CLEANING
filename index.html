@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AZ & R CLEANING | Nettoyage Professionnel à Creil, Oise & IDF - Devis Gratuit</title>
+    <meta name="description" content="Société de nettoyage éco-responsable pour bureaux, résidences et chantiers à Creil et Oise. Devis rapide en 24h.">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    AZ & R <span>CLEANING</span>
+                    <small>NETTOYAGE ÉCO-RESPONSABLE</small>
+                </div>
+                <nav>
+                    <ul id="nav-list">
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#simulateur">Devis</a></li>
+                        <li><a href="#avis">Avis</a></li>
+                        <li><a href="#galerie">Galerie</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="header-cta">
+                    <a href="tel:0612345678" class="phone-btn">
+                        <i class="fas fa-phone"></i> 06 12 34 56 78
+                    </a>
+                    <a href="#simulateur" class="btn btn-primary">Devis Gratuit</a>
+                </div>
+                <div class="burger" id="burger-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container">
+            <div id="title-wrapper">
+                <div id="typewritter-wrapper">
+                    <span class="main-title"></span>
+                </div>
+            </div>
+            <p>Solutions éco-responsables pour bureaux, copropriétés et chantiers. Devis gratuit en 24h, intervention rapide.</p>
+            <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+                <a href="#simulateur" class="btn btn-primary" style="background: white; color: var(--dark);">
+                    <i class="fas fa-calculator"></i> Simuler mon Devis
+                </a>
+                <a href="tel:0612345678" class="btn btn-primary">
+                    <i class="fas fa-phone"></i> Appeler Maintenant
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section-padding fade-in">
+        <div class="container">
+            <h2 class="text-center">Nos Services de Nettoyage</h2>
+            <p class="text-center" style="max-width: 700px; margin: 0 auto 48px;">
+                Solutions complètes adaptées à vos besoins professionnels et résidentiels.
+            </p>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=600&q=80" alt="Nettoyage bureaux">
+                    </div>
+                    <div class="card-body">
+                        <i class="fas fa-building"></i>
+                        <h3>Nettoyage de Bureaux</h3>
+                        <p>Espaces de travail impeccables pour booster la productivité de vos équipes.</p>
+                        <ul>
+                            <li>Quotidien ou hebdomadaire</li>
+                            <li>Désinfection postes de travail</li>
+                            <li>Salles de réunion</li>
+                            <li>Sanitaires professionnels</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1560185007-c5ca9d2c014d?auto=format&fit=crop&w=600&q=80" alt="Copropriétés">
+                    </div>
+                    <div class="card-body">
+                        <i class="fas fa-home"></i>
+                        <h3>Copropriétés & Résidences</h3>
+                        <p>Entretien régulier des parties communes pour un cadre de vie agréable.</p>
+                        <ul>
+                            <li>Halls et cages d'escalier</li>
+                            <li>Parkings et caves</li>
+                            <li>Espaces verts</li>
+                            <li>Vitrerie extérieure</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="card-img">
+                        <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=600&q=80" alt="Fin de chantier">
+                    </div>
+                    <div class="card-body">
+                        <i class="fas fa-hard-hat"></i>
+                        <h3>Fin de Chantier</h3>
+                        <p>Remise à neuf après travaux pour une livraison impeccable.</p>
+                        <ul>
+                            <li>Dépoussiérage intégral</li>
+                            <li>Nettoyage vitres & sols</li>
+                            <li>Évacuation gravats</li>
+                            <li>Intervention 24/48h</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SIMULATEUR DEVIS -->
+    <section id="simulateur" class="simulator-section section-padding fade-in">
+        <div class="container">
+            <h2 class="text-center">Simulez Votre Devis en 2 Minutes</h2>
+            <p class="text-center" style="margin-bottom: 40px;">Estimation instantanée et gratuite</p>
+            <div class="sim-container">
+                <div class="form-group">
+                    <label>Type de Service</label>
+                    <select id="service-type">
+                        <option value="1.2">Nettoyage Bureaux (1.20€/m²)</option>
+                        <option value="0.8">Copropriété (0.80€/m²)</option>
+                        <option value="2.5">Fin de Chantier (2.50€/m²)</option>
+                        <option value="3.0">Vitrerie (3.00€/m²)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Surface (m²) : <strong id="surface-display">100</strong> m²</label>
+                    <input type="range" id="surface-range" min="20" max="1000" value="100" step="10">
+                </div>
+                <div class="form-group">
+                    <label>Fréquence</label>
+                    <select id="frequence">
+                        <option value="1">Ponctuel</option>
+                        <option value="0.9">Hebdomadaire (-10%)</option>
+                        <option value="0.8">Quotidien (-20%)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Options Supplémentaires</label>
+                    <div>
+                        <label><input type="checkbox" value="0.5"> Décapage sols (+0.50€/m²)</label><br>
+                        <label><input type="checkbox" value="0.3"> Traitement anti-bactérien (+0.30€/m²)</label><br>
+                        <label><input type="checkbox" value="0.4"> Nettoyage moquettes (+0.40€/m²)</label>
+                    </div>
+                </div>
+                <button onclick="calculerDevis()" class="btn btn-primary" style="width: 100%; margin-top: 24px;">
+                    <i class="fas fa-calculator"></i> Calculer mon Devis
+                </button>
+                <div id="resultat" class="result-box">
+                    <h3>Votre Estimation</h3>
+                    <div class="price-tag"><span id="prix-final">0</span> €</div>
+                    <p style="font-size: 0.9rem; color: #666;">*Prix indicatif HT, devis final après visite</p>
+                    <canvas id="price-chart" style="max-height: 200px; margin-top: 20px;"></canvas>
+                    <a href="tel:0612345678" class="btn btn-primary" style="margin-top: 20px;">
+                        <i class="fas fa-phone"></i> Confirmer par Téléphone
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- POURQUOI NOUS -->
+    <section class="section-padding fade-in">
+        <div class="container">
+            <h2 class="text-center">Pourquoi Choisir AZ & R CLEANING ?</h2>
+            <div class="features-grid" style="margin-top: 48px;">
+                <div class="feature-item">
+                    <i class="fas fa-leaf"></i>
+                    <h4>Éco-Responsable</h4>
+                    <p>Produits 100% biodégradables et certifiés Ecolabel</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-clock"></i>
+                    <h4>Réactivité 24/48h</h4>
+                    <p>Intervention rapide pour toute urgence</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <h4>Assurance RC Pro</h4>
+                    <p>Couverture complète de vos locaux</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-award"></i>
+                    <h4>15 Ans d'Expérience</h4>
+                    <p>Expertise reconnue dans l'Oise</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AVIS CLIENTS -->
+    <section id="avis" class="testimonials section-padding fade-in">
+        <div class="container">
+            <h2 class="text-center">Ce que Disent Nos Clients</h2>
+            <div class="carousel">
+                <div class="group">
+                    <div class="card">
+                        <div class="review-card">
+                            <div class="stars">★★★★★</div>
+                            <img src="https://i.pravatar.cc/60?img=1" alt="Client">
+                            <p>"Service impeccable pour notre immeuble depuis 3 ans. Équipe professionnelle et ponctuelle."</p>
+                            <strong>Marie D. - Syndic Creil</strong>                        
+                        </div>
+
+                    </div>
+                    <div class="card">
+                        <div class="review-card">
+                            <div class="stars">★★★★★</div>
+                            <img src="https://i.pravatar.cc/60?img=2" alt="Client">
+                            <p>"Fin de chantier réalisée en temps record. Résultat parfait, je recommande !"</p>
+                            <strong>Jean-Pierre L. - Promoteur</strong>                            
+                        </div>
+
+                    </div>
+                    <div class="card">
+                        <div class="review-card">
+                            <div class="stars">★★★★★</div>
+                            <img src="https://i.pravatar.cc/60?img=3" alt="Client">
+                            <p>"Bureaux toujours nickel. L'équipe est discrète et efficace. Très satisfait."</p>
+                            <strong>Sophie M. - DRH Compiègne</strong>                            
+                        </div>
+
+                    </div>
+                    <div class="card">
+                        <div class="review-card">
+                            <div class="stars">★★★★★</div>
+                            <img src="https://i.pravatar.cc/60?img=3" alt="Client">
+                            <p>"Bureaux toujours nickel. L'équipe est discrète et efficace. Très satisfait."</p>
+                            <strong>Sophie M. - DRH Compiègne</strong>                            
+                        </div>
+
+                    </div>
+                </div>
+                <!-- That's for the carousel -->
+                <div aria-hidden class="group">
+                    <div class="card">
+                        <div class="review-card">
+                            <div class="stars">★★★★★</div>
+                            <img src="https://i.pravatar.cc/60?img=1" alt="Client">
+                            <p>"Service impeccable pour notre immeuble depuis 3 ans. Équipe professionnelle et ponctuelle."</p>
+                            <strong>Marie D. - Syndic Creil</strong>                        
+                        </div>
+
+                    </div>
+                    <div class="card">
+                        <div class="review-card">
+                            <div class="stars">★★★★★</div>
+                            <img src="https://i.pravatar.cc/60?img=2" alt="Client">
+                            <p>"Fin de chantier réalisée en temps record. Résultat parfait, je recommande !"</p>
+                            <strong>Jean-Pierre L. - Promoteur</strong>                            
+                        </div>
+
+                    </div>
+                    <div class="card">
+                        <div class="review-card">
+                            <div class="stars">★★★★★</div>
+                            <img src="https://i.pravatar.cc/60?img=3" alt="Client">
+                            <p>"Bureaux toujours nickel. L'équipe est discrète et efficace. Très satisfait."</p>
+                            <strong>Sophie M. - DRH Compiègne</strong>                            
+                        </div>
+
+                    </div>
+                    <div class="card">
+                        <div class="review-card">
+                            <div class="stars">★★★★★</div>
+                            <img src="https://i.pravatar.cc/60?img=3" alt="Client">
+                            <p>"Bureaux toujours nickel. L'équipe est discrète et efficace. Très satisfait."</p>
+                            <strong>Sophie M. - DRH Compiègne</strong>                            
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERIE -->
+    <section id="galerie" class="section-padding fade-in">
+        <div class="container">
+            <h2 class="text-center">Nos Réalisations</h2>
+            <div class="gallery-grid" style="margin-top: 48px;">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=400&q=80" alt="Avant/Après">
+                    <div class="gallery-caption">Bureau Open Space - Creil</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=400&q=80" alt="Avant/Après">
+                    <div class="gallery-caption">Copropriété 120 Lots - Senlis</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=400&q=80" alt="Avant/Après">
+                    <div class="gallery-caption">Fin Chantier Résidence - Compiègne</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=400&q=80" alt="Avant/Après">
+                    <div class="gallery-caption">Nettoyage Vitres - Tour de Bureau</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ZONE INTERVENTION -->
+    <section class="section-padding fade-in" style="background: var(--light);">
+        <div class="container">
+            <h2 class="text-center">Zone d'Intervention</h2>
+            <p class="text-center">Nous intervenons dans toute l'Oise et le Nord de l'Île-de-France</p>
+            <div class="zone-map">
+                <ul>
+                    <li><i class="fas fa-map-marker-alt text-accent"></i> Creil</li>
+                    <li><i class="fas fa-map-marker-alt text-accent"></i> Senlis</li>
+                    <li><i class="fas fa-map-marker-alt text-accent"></i> Compiègne</li>
+                    <li><i class="fas fa-map-marker-alt text-accent"></i> Beauvais</li>
+                    <li><i class="fas fa-map-marker-alt text-accent"></i> Chantilly</li>
+                    <li><i class="fas fa-map-marker-alt text-accent"></i> Clermont</li>
+                    <li><i class="fas fa-map-marker-alt text-accent"></i> Nogent-sur-Oise</li>
+                    <li><i class="fas fa-map-marker-alt text-accent"></i> Et toute l'Oise</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section-padding fade-in">
+        <div class="container">
+            <h2 class="text-center">Questions Fréquentes</h2>
+            <div class="faq-container" style="margin-top: 48px;">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Quel est le délai pour un devis ? 
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Nous vous répondons sous 24h maximum avec un devis détaillé.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Utilisez-vous des produits écologiques ? 
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Oui, tous nos produits sont certifiés Ecolabel et respectueux de l'environnement.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Êtes-vous assurés ? 
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Absolument, nous disposons d'une RC Pro complète pour tous nos services.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Quelle est votre zone d'intervention ? 
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Toute l'Oise (60) et le nord de l'Île-de-France, avec un focus sur Creil et ses environs.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contact" class="fade-in">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h4>AZ & R CLEANING</h4>
+                    <p>Expert en nettoyage éco-responsable depuis 2010.</p>
+                    <div style="margin-top: 24px;">
+                        <i class="fas fa-map-marker-alt text-accent"></i> 5 Rue Exemple, 60100 Creil<br>
+                        <i class="fas fa-phone text-accent"></i> <a href="tel:0612345678">06 12 34 56 78</a><br>
+                        <i class="fas fa-envelope text-accent"></i> <a href="mailto:contact@azrcleaning.fr">contact@azrcleaning.fr</a><br>
+                        <i class="fas fa-clock text-accent"></i> Lun-Ven : 8h-18h
+                    </div>
+                    <div style="margin-top: 24px;">
+                        <a href="https://wa.me/33612345678" class="btn btn-primary" style="background: #25D366;">
+                            <i class="fab fa-whatsapp"></i> Chat WhatsApp
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Nettoyage Bureaux</a></li>
+                        <li><a href="#services">Copropriétés</a></li>
+                        <li><a href="#services">Fin de Chantier</a></li>
+                        <li><a href="#services">Nettoyage Vitres</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Liens Utiles</h4>
+                    <ul>
+                        <li><a href="#simulateur">Simulateur Devis</a></li>
+                        <li><a href="#galerie">Galerie</a></li>
+                        <li><a href="#avis">Avis Clients</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Newsletter</h4>
+                    <p>Recevez nos conseils propreté.</p>
+                    <form style="margin-top: 16px;" onsubmit="event.preventDefault(); alert('Merci pour votre inscription !');">
+                        <input type="email" placeholder="Votre email" required
+                               style="width: 100%; padding: 12px; border-radius: 8px; border: 1px solid #555; background: #333; color: white; margin-bottom: 12px;">
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">S'abonner</button>
+                    </form>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 AZ & R CLEANING. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
